@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sanakaaos – suomenkielinen sanapeli</title>
+<meta name="description" content="Uusi teemasanapulma joka päivä. Etsi sanat kirjainruudukosta!">
+<meta property="og:title" content="Sanakaaos">
+<meta property="og:description" content="Uusi teemasanapulma joka päivä. Etsi sanat kirjainruudukosta!">
+<meta property="og:image" content="https://haligames.github.io/sanakaaos/kuvake.png">
+<meta property="og:url" content="https://haligames.github.io/sanakaaos/">
+<link rel="icon" href="kuvake.png">
+<style>
+body{font-family:-apple-system,system-ui,sans-serif;background:#F6EFE3;color:#2A2420;margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center}
+main{padding:2rem 1.5rem;max-width:26rem}
+img{width:112px;height:112px;border-radius:24px;box-shadow:0 4px 14px rgba(0,0,0,.12)}
+h1{font-size:2rem;letter-spacing:.2em;margin:1.2rem 0 .3rem}
+p{line-height:1.5;margin:.4rem 0 1.6rem;color:#6B5F55}
+a.btn{display:block;margin:.7rem 0;padding:.9rem 1rem;border-radius:999px;background:#C8622A;color:#fff;font-weight:600;text-decoration:none}
+a.btn.alt{background:none;color:#C8622A;border:2px solid #C8622A}
+</style>
+</head>
+<body>
+<main>
+<img src="kuvake.png" alt="">
+<h1>SANAKAAOS</h1>
+<p>Uusi teemasanapulma joka päivä. Etsi sanat kirjainruudukosta!</p>
+<a class="btn" href="https://apps.apple.com/fi/app/id6840719570">Lataa App Storesta</a>
+<a class="btn alt" id="play" href="https://play.google.com/store/apps/details?id=fi.haligames.sanakaaos">Lataa Google Playsta</a>
+</main>
+<script>
+// true once the Play listing is public: Android phones then go straight to Play.
+var ANDROID_LIVE = false;
+var ios = "https://apps.apple.com/fi/app/id6840719570";
+var play = "https://play.google.com/store/apps/details?id=fi.haligames.sanakaaos";
+var ua = navigator.userAgent;
+var isIOS = /iPhone|iPad|iPod/.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+if (isIOS) location.replace(ios);
+else if (/Android/.test(ua) && ANDROID_LIVE) location.replace(play);
+</script>
+</body>
+</html>
